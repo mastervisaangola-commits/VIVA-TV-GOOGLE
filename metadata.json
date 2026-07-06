@@ -1,0 +1,6 @@
+{
+  "name": "Viva TV",
+  "description": "Seu portal de entretenimento. Assista aos jogos do dia, séries, filmes e canais de TV ao vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
